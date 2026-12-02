@@ -1,7 +1,7 @@
 /*
 Theme Name: Spider Biografia
 Description: Biografia bilíngue de Anderson Silva com blocos nativos do Gutenberg.
-Version: 1.0.0
+Version: 1.1.0
 Requires at least: 6.6
 Requires PHP: 7.4
 Text Domain: spider-biografia
@@ -145,3 +145,79 @@ Text Domain: spider-biografia
 
 .spider-site .spider-content:focus,
 .spider-site .spider-locale:focus { outline-offset: -3px; }
+
+/* Chapters stay readable without scripts, including when reached by a direct link. */
+.spider-chapter-index {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5rem 1.75rem;
+	padding-inline-start: 1.2rem;
+}
+.spider-chapter-index a,
+.spider-chapter-link a,
+.spider-chapter-next a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+}
+.spider-chapter {
+	margin-block-start: 2.25rem;
+	padding: clamp(1rem, 3vw, 2.5rem);
+	background: var(--spider-panel);
+	border: 1px solid var(--spider-border);
+	border-radius: .4rem;
+	scroll-margin-block: 1rem;
+}
+.spider-chapter:target { border-color: var(--spider-gold); }
+.spider-site :is(.spider-chapter, .spider-chapter-copy, .spider-voice) > * + * {
+	margin-block-start: 1rem;
+}
+.spider-chapter-grid {
+	display: grid;
+	align-items: start;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+	gap: clamp(1rem, 4vw, 3rem);
+}
+.spider-site .spider-chapter-image img { display: block; width: 100%; height: auto; border-radius: .25rem; }
+.spider-site .spider-chapter-image figcaption,
+.spider-site .spider-credit { color: var(--spider-muted); font-size: .875rem; }
+
+.spider-voice {
+	padding: 1rem;
+	border-inline-start: .25rem solid var(--spider-gold);
+	background: var(--spider-black);
+}
+.spider-site .spider-voice blockquote {
+	margin-inline: 0;
+	padding-inline: 0;
+	border: 0;
+	font-size: 1.125rem;
+}
+.spider-site :is(.spider-voice, .spider-quiz-review) h4 { margin: 0; font-size: 1.125rem; }
+.spider-site :is(.spider-answer, .spider-video) > summary {
+	display: list-item;
+	min-height: 2.75rem;
+	padding-block: .4rem;
+	box-sizing: border-box;
+	color: var(--spider-gold);
+	cursor: pointer;
+}
+.spider-site .spider-answer > p + p { margin-block-start: .5rem; }
+.spider-site :is(.spider-chapter, .spider-quiz-section, .spider-quiz-review h3):focus {
+	outline: 2px solid var(--spider-white);
+	outline-offset: -.2rem;
+}
+@media (forced-colors: active) {
+	.spider-site :is(.spider-chapter, .spider-quiz-section, .spider-quiz-review h3):focus {
+		outline-color: Highlight;
+	}
+}
+
+.spider-site .spider-video iframe {
+	display: block;
+	width: 100%;
+	min-height: 12.5rem;
+	aspect-ratio: 16 / 9;
+	border: 0;
+	margin-block-end: 1rem;
+}

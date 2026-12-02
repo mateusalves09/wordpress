@@ -17,7 +17,7 @@ add_action( 'wp_enqueue_scripts', function () {
 
 add_filter( 'render_block_core/group', function ( $content, $block ) {
 	$classes = explode( ' ', $block['attrs']['className'] ?? '' );
-	if ( in_array( 'spider-content', $classes, true ) ) {
+	if ( array_intersect( array( 'spider-content', 'spider-chapter', 'spider-quiz-section' ), $classes ) ) {
 		$markup = new WP_HTML_Tag_Processor( $content );
 		if ( $markup->next_tag() ) {
 			$markup->set_attribute( 'tabindex', '-1' );

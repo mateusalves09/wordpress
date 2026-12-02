@@ -16,7 +16,7 @@
 <p class="spider-brand"><a href="#spider-en">The Spider</a></p>
 <!-- /wp:paragraph -->
 <!-- wp:html -->
-<nav class="spider-nav" aria-label="Biography navigation"><a href="#spider-en-career">Career</a><a href="#spider-en-record">Record</a><a href="#spider-en-style">Style</a><a href="#spider-en-quiz">Quiz</a><a href="#spider-pt" lang="pt-BR" hreflang="pt-BR">Ler em português</a></nav>
+<nav class="spider-nav" aria-label="Biography navigation"><a href="#spider-en-career">Career</a><a href="#spider-en-chapters">Chapters</a><a href="#spider-en-record">Record</a><a href="#spider-en-style">Style</a><a href="#spider-en-quiz">Quiz</a><a href="#spider-pt" lang="pt-BR" hreflang="pt-BR">Ler em português</a></nav>
 <!-- /wp:html -->
 </header>
 <!-- /wp:group -->
@@ -39,7 +39,7 @@
 <p>From Curitiba to the top of the UFC. Follow the Brazilian fighter who ruled the middleweight division and entered the Hall of Fame.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"spider-cta"} -->
-<p class="spider-cta"><a href="#spider-en-career">Explore his career</a></p>
+<p class="spider-cta"><a href="#spider-en-origens">Discover his story</a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -64,6 +64,9 @@
 <!-- wp:paragraph -->
 <p>Silva debuted in Japan’s PRIDE Fighting Championships with a win over Alex Stiebling.</p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-chapter-link"} -->
+<p class="spider-chapter-link"><a href="#spider-en-japao-ufc">Read chapter — From Japan to the UFC</a></p>
+<!-- /wp:paragraph -->
 </article>
 <!-- /wp:group -->
 <!-- wp:group {"layout":{"type":"default"},"tagName":"article","className":"spider-card"} -->
@@ -76,6 +79,9 @@
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>He debuted against Chris Leben in June. In October he defeated Rich Franklin at UFC 64 to become middleweight champion.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-chapter-link"} -->
+<p class="spider-chapter-link"><a href="#spider-en-japao-ufc">Read chapter — From Japan to the UFC</a></p>
 <!-- /wp:paragraph -->
 </article>
 <!-- /wp:group -->
@@ -90,6 +96,9 @@
 <!-- wp:paragraph -->
 <p>At UFC 117 he won by submission in the fifth round to retain the title.</p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-chapter-link"} -->
+<p class="spider-chapter-link"><a href="#spider-en-quinto-round">Read chapter — The fifth round</a></p>
+<!-- /wp:paragraph -->
 </article>
 <!-- /wp:group -->
 <!-- wp:group {"layout":{"type":"default"},"tagName":"article","className":"spider-card"} -->
@@ -103,6 +112,9 @@
 <!-- wp:paragraph -->
 <p>The rematch win over Chael Sonnen at UFC 148 marked his tenth consecutive middleweight title defense.</p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-chapter-link"} -->
+<p class="spider-chapter-link"><a href="#spider-en-quinto-round">Read chapter — The fifth round</a></p>
+<!-- /wp:paragraph -->
 </article>
 <!-- /wp:group -->
 <!-- wp:group {"layout":{"type":"default"},"tagName":"article","className":"spider-card"} -->
@@ -115,6 +127,221 @@
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>He was inducted into the UFC Hall of Fame’s Pioneer Wing in recognition of his career.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-chapter-link"} -->
+<p class="spider-chapter-link"><a href="#spider-en-legado">Read chapter — After the belt</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-section spider-chapters","tagName":"section","anchor":"spider-en-chapters"} -->
+<section id="spider-en-chapters" class="wp-block-group spider-section spider-chapters">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The life behind the Spider</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>From his childhood in Curitiba to the boxing ring, follow the story chapter by chapter or choose where to begin.</p>
+<!-- /wp:paragraph -->
+<!-- wp:list {"className":"spider-chapter-index"} -->
+<ul class="wp-block-list spider-chapter-index">
+<!-- wp:list-item -->
+<li><a href="#spider-en-origens">Before the Spider</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="#spider-en-japao-ufc">From Japan to the UFC</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="#spider-en-quinto-round">The fifth round</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="#spider-en-legado">After the belt</a></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter","tagName":"article","anchor":"spider-en-origens"} -->
+<article id="spider-en-origens" class="wp-block-group spider-chapter">
+<!-- wp:paragraph {"className":"spider-kicker"} -->
+<p class="spider-kicker">Curitiba · Childhood and training</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Before the Spider</h3>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-grid"} -->
+<div class="wp-block-group spider-chapter-grid">
+<!-- wp:image {"className":"spider-chapter-image"} -->
+<figure class="wp-block-image spider-chapter-image"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/' ) ); ?>chapter-origins.webp" alt="Mats in a modest martial arts training room"/><figcaption class="wp-element-caption">Illustration of a training room.</figcaption></figure>
+<!-- /wp:image -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-copy"} -->
+<div class="wp-block-group spider-chapter-copy">
+<!-- wp:paragraph -->
+<p>Anderson Silva was born in São Paulo and moved to Curitiba at the age of four. He grew up with his aunt and uncle, whom he considers his parents. Years later, speaking with Marcelo Tas, he recalled how much they taught him about responsibility.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>He took up taekwondo when he was young. Muay Thai was part of his training in Curitiba. Long before the big arenas, practicing different martial arts helped him develop the range he would bring to MMA.</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-voice"} -->
+<div class="wp-block-group spider-voice">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">In his own words</h4>
+<!-- /wp:heading -->
+<!-- wp:quote -->
+<blockquote class="wp-block-quote">
+<!-- wp:paragraph -->
+<p><span lang="pt-BR">o “Spider Anderson” foi conhecido pelo mundo, foi em uma luta no Pride</span></p>
+<!-- /wp:paragraph -->
+</blockquote>
+<!-- /wp:quote -->
+<!-- wp:paragraph -->
+<p><strong>Translation</strong> “Spider Anderson” became known around the world at a PRIDE fight.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit">Anderson Silva on Provoca, recalling how his nickname gained international attention.</p>
+<!-- /wp:paragraph -->
+<!-- wp:details {"className":"spider-video"} -->
+<details class="wp-block-details spider-video"><summary>Load YouTube video</summary>
+<!-- wp:paragraph -->
+<p><a href="https://www.youtube.com/watch?v=EBoF6CSUymo">Watch the Provoca clip about his childhood (Portuguese)</a></p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit"><a href="https://cultura.uol.com.br/esporte/noticias/2023/12/05/6867_anderson-silva-fala-sobre-sua-serie-biografica-no-provoca-desta-terca-5.html">TV Cultura · Provoca interview (Portuguese)</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-chapter-next"} -->
+<p class="spider-chapter-next"><a href="#spider-en-japao-ufc">Next chapter — From Japan to the UFC</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter","tagName":"article","anchor":"spider-en-japao-ufc"} -->
+<article id="spider-en-japao-ufc" class="wp-block-group spider-chapter">
+<!-- wp:paragraph {"className":"spider-kicker"} -->
+<p class="spider-kicker">2002–2006 · The rise to the title</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">From Japan to the UFC</h3>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-grid"} -->
+<div class="wp-block-group spider-chapter-grid">
+<!-- wp:image {"className":"spider-chapter-image"} -->
+<figure class="wp-block-image spider-chapter-image"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/' ) ); ?>chapter-rise.webp" alt="Entrance tunnel leading to a brightly lit arena"/><figcaption class="wp-element-caption">Illustration of an arena.</figcaption></figure>
+<!-- /wp:image -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-copy"} -->
+<div class="wp-block-group spider-chapter-copy">
+<!-- wp:paragraph -->
+<p>In 2002, Silva debuted in Japan’s PRIDE Fighting Championships with a win over Alex Stiebling. Four years later, he arrived in the UFC with experience competing in different countries and promotions.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Silva beat Chris Leben in his UFC debut in June 2006. In October, he faced defending champion Rich Franklin at UFC 64 and won the middleweight belt. He had gone from newcomer to champion in less than four months.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit"><a href="https://www.sherdog.com/fighter/Anderson-Silva-1356">Sherdog · Fight record</a> · <a href="https://www.ufc.com/news/anderson-silva-named-ufc-hall-fame-class-2023-middleweight-brazil">UFC · Hall of Fame career profile</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-chapter-next"} -->
+<p class="spider-chapter-next"><a href="#spider-en-quinto-round">Next chapter — The fifth round</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter","tagName":"article","anchor":"spider-en-quinto-round"} -->
+<article id="spider-en-quinto-round" class="wp-block-group spider-chapter">
+<!-- wp:paragraph {"className":"spider-kicker"} -->
+<p class="spider-kicker">2010 · UFC 117</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The fifth round</h3>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-grid"} -->
+<div class="wp-block-group spider-chapter-grid">
+<!-- wp:image {"className":"spider-chapter-image"} -->
+<figure class="wp-block-image spider-chapter-image"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/' ) ); ?>chapter-round.webp" alt="An empty octagon under arena lights"/><figcaption class="wp-element-caption">Illustration of an octagon.</figcaption></figure>
+<!-- /wp:image -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-copy"} -->
+<div class="wp-block-group spider-chapter-copy">
+<!-- wp:paragraph -->
+<p>Anderson arrived in Oakland for UFC 117 as the middleweight champion. Chael Sonnen controlled the first four rounds. When the final round began, Silva needed to turn the fight around to keep his title.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Silva won by submission at 3:10 of the final round. The two met again in 2012. Silva’s win in the rematch at UFC 148 was his tenth consecutive title defense. Their first fight entered the UFC Hall of Fame in 2024.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit"><a href="https://www.ufc.com/hof/silva-vs-sonnen-1-hall-of-fame">UFC · The fight in the Hall of Fame</a> · <a href="https://www.ufc.com/news/anderson-silva-named-ufc-hall-fame-class-2023-middleweight-brazil">UFC · Ten title defenses</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-chapter-next"} -->
+<p class="spider-chapter-next"><a href="#spider-en-legado">Next chapter — After the belt</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter","tagName":"article","anchor":"spider-en-legado"} -->
+<article id="spider-en-legado" class="wp-block-group spider-chapter">
+<!-- wp:paragraph {"className":"spider-kicker"} -->
+<p class="spider-kicker">2013 onward · Reinvention and legacy</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">After the belt</h3>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-grid"} -->
+<div class="wp-block-group spider-chapter-grid">
+<!-- wp:image {"className":"spider-chapter-image"} -->
+<figure class="wp-block-image spider-chapter-image"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/' ) ); ?>chapter-legacy.webp" alt="Golden boxing gloves hanging next to a boxing ring"/><figcaption class="wp-element-caption">Illustration of boxing equipment.</figcaption></figure>
+<!-- /wp:image -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-chapter-copy"} -->
+<div class="wp-block-group spider-chapter-copy">
+<!-- wp:paragraph -->
+<p>His title reign ended in 2013 when he lost to Chris Weidman at UFC 162. After leaving the UFC, Silva returned to professional boxing in 2021 and defeated Julio César Chávez Jr. by split decision in Mexico.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>In 2023, he entered the Pioneer Wing of the UFC Hall of Fame. The induction honored his MMA career two years after the win that marked his return to the boxing ring.</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"spider-voice"} -->
+<div class="wp-block-group spider-voice">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">In his own words</h4>
+<!-- /wp:heading -->
+<!-- wp:quote -->
+<blockquote class="wp-block-quote">
+<!-- wp:paragraph -->
+<p><span lang="en">I put my heart and whole passion into this sport.</span></p>
+<!-- /wp:paragraph -->
+</blockquote>
+<!-- /wp:quote -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit">Anderson Silva speaking to MMA Fighting in June 2021, ahead of his boxing match against Julio César Chávez Jr.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://www.mmafighting.com/2021/6/19/22539786/anderson-silva-knows-boxing-is-far-different-from-mma-but-ultimately-its-a-contact-sport-its-a-fight">Read the MMA Fighting interview</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:details {"className":"spider-video"} -->
+<details class="wp-block-details spider-video"><summary>Load YouTube video</summary>
+<!-- wp:paragraph -->
+<p><a href="https://www.youtube.com/watch?v=qHeSVEBWMFo">Watch the ESPN interview about boxing</a></p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-credit"} -->
+<p class="spider-credit"><a href="https://abcnews.com/Sports/anderson-silva-stuns-julio-cesar-chavez-jr-split/story?id=78383947">ESPN · Boxing match result</a> · <a href="https://www.ufc.com/news/anderson-silva-named-ufc-hall-fame-class-2023-middleweight-brazil">UFC · Hall of Fame class of 2023</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"spider-chapter-next"} -->
+<p class="spider-chapter-next"><a href="#spider-en-quiz">Test what I learned in the quiz</a></p>
 <!-- /wp:paragraph -->
 </article>
 <!-- /wp:group -->
@@ -243,6 +470,16 @@
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
+<!-- wp:details {"className":"spider-answer"} -->
+<details class="wp-block-details spider-answer"><summary>See answer and explanation</summary>
+<!-- wp:paragraph -->
+<p>Silva made his UFC debut against Chris Leben in June 2006.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="#spider-en-japao-ufc">Revisit his UFC debut</a></p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"layout":{"type":"default"},"className":"spider-question spider-card"} -->
@@ -263,6 +500,16 @@
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
+<!-- wp:details {"className":"spider-answer"} -->
+<details class="wp-block-details spider-answer"><summary>See answer and explanation</summary>
+<!-- wp:paragraph -->
+<p>Rich Franklin held the middleweight title when Silva defeated him at UFC 64.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="#spider-en-japao-ufc">Read about his first UFC title</a></p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"layout":{"type":"default"},"className":"spider-question spider-card"} -->
@@ -283,6 +530,16 @@
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
+<!-- wp:details {"className":"spider-answer"} -->
+<details class="wp-block-details spider-answer"><summary>See answer and explanation</summary>
+<!-- wp:paragraph -->
+<p>The rematch with Chael Sonnen at UFC 148 was his tenth consecutive title defense.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="#spider-en-quinto-round">Read about the rivalry with Sonnen</a></p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
 </div>
 <!-- /wp:group -->
 </section>
