@@ -1,7 +1,7 @@
 /*
 Theme Name: Spider Biografia
 Description: Biografia bilíngue de Anderson Silva com blocos nativos do Gutenberg.
-Version: 1.1.0
+Version: 1.1.1
 Requires at least: 6.6
 Requires PHP: 7.4
 Text Domain: spider-biografia
@@ -63,13 +63,19 @@ Text Domain: spider-biografia
 	overflow: hidden;
 	margin: 0;
 }
-.spider-site .spider-hero-image img { width: 100%; height: 100%; object-fit: cover; object-position: 68% center; }
+.spider-site .spider-hero-image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	object-position: right center;
+}
 .spider-hero::before {
 	content: "";
 	position: absolute;
 	inset: 0;
 	z-index: -1;
-	background: linear-gradient(90deg, rgba(0, 0, 0, .88), rgba(0, 0, 0, .64));
+	background: linear-gradient(90deg, rgba(0, 0, 0, .88) 35%, rgba(0, 0, 0, .25));
 }
 .spider-hero-inner { display: grid; justify-items: start; align-content: center; gap: 1.2rem; min-height: 33rem; padding-block: clamp(4rem, 13vw, 9rem); }
 .spider-site h1 { font-size: clamp(2.8rem, 9vw, 7.5rem); font-weight: 950; letter-spacing: -.07em; text-transform: uppercase; }
@@ -124,8 +130,11 @@ Text Domain: spider-biografia
 .spider-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.5rem; color: var(--spider-muted); }
 .spider-site .spider-style-image img { width: 100%; max-width: 32rem; height: auto; border-radius: .25rem; }
 
-@media (max-width: 36rem) {
-	.spider-hero-inner { min-height: 25rem; }
+@media (max-width: 48rem) {
+	.spider-site .spider-hero .spider-hero-image { position: static; }
+	.spider-site .spider-hero-image img { height: auto; }
+	.spider-hero::before { content: none; }
+	.spider-hero-inner { min-height: auto; padding-block: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
 	.spider-site *, .spider-site *::before, .spider-site *::after {
